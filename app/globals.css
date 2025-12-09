@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0A0A0A;
+  --foreground: #FFFFFF;
+  --charcoal: #1A1A1A;
+  --medium-grey: #808080;
+  --light-grey: #E5E5E5;
+  --soft-grey: #B8B8B8;
+  --metallic-silver: #C0C0C0;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-charcoal: var(--charcoal);
+  --color-grey: var(--medium-grey);
+  --color-light: var(--light-grey);
+  --color-accent: var(--metallic-silver);
+  --font-sans: var(--font-outfit), system-ui, sans-serif;
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-slow: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  @keyframes float {
+
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0A0A0A;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #808080;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8B8B8;
+}
+
+/* Glass Utility - Monochrome Version */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-dark {
+  background: rgba(26, 26, 26, 0.6);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Metallic Gradient Utility */
+.gradient-metallic {
+  background: linear-gradient(135deg, #C0C0C0 0%, #808080 100%);
+}
+
+/* Subtle Depth Gradient */
+.gradient-depth {
+  background: linear-gradient(180deg, #1A1A1A 0%, #0A0A0A 100%);
+}
