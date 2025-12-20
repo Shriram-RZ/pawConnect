@@ -219,7 +219,7 @@ export default function DomeGallery(props: any) {
       root.style.setProperty('--image-filter', grayscale ? 'grayscale(1)' : 'none');
       applyTransform(rotationRef.current.x, rotationRef.current.y);
 
-      const enlargedOverlay = viewerRef.current?.querySelector('.enlarge');
+      const enlargedOverlay = viewerRef.current?.querySelector('.enlarge') as HTMLElement | null;
       if (enlargedOverlay && frameRef.current && mainRef.current) {
         const frameR = frameRef.current.getBoundingClientRect();
         const mainR = mainRef.current.getBoundingClientRect();
@@ -407,6 +407,7 @@ export default function DomeGallery(props: any) {
         return;
       }
       const currentRect = overlay.getBoundingClientRect();
+      if (!rootRef.current) return;
       const rootRect = rootRef.current.getBoundingClientRect();
       const originalPosRelativeToRoot = {
         left: originalPos.left - rootRect.left,
@@ -542,7 +543,9 @@ export default function DomeGallery(props: any) {
       const img = document.createElement('img');
       img.src = rawSrc;
       overlay.appendChild(img);
-      viewerRef.current.appendChild(overlay);
+      if (viewerRef.current) {
+        viewerRef.current.appendChild(overlay);
+      }
       const tx0 = tileR.left - frameR.left;
       const ty0 = tileR.top - frameR.top;
       const sx0 = tileR.width / frameR.width;

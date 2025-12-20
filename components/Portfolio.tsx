@@ -84,9 +84,51 @@ export default function Portfolio() {
                     className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
                 >
                     {projects.map((project, index) => (
-                    project.cta ? (
-                        <Link key={project.title} href={project.cta.href} aria-label={`Open gallery for ${project.title}`} className="block">
+                        project.cta ? (
+                            <Link key={project.title} href={project.cta.href} aria-label={`Open gallery for ${project.title}`} className="block">
+                                <motion.div
+                                    variants={fadeInUp}
+                                    whileHover={{ y: -10 }}
+                                    className="group relative overflow-hidden rounded-2xl glass-dark cursor-pointer"
+                                >
+                                    {/* Gradient Background */}
+                                    <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient} opacity-10 group-hover:opacity-20 transition-opacity`} />
+
+                                    {/* Content */}
+                                    <div className="relative p-8 h-80 flex flex-col justify-end">
+                                        {/* Decorative Element */}
+                                        <div className={`absolute top-8 right-8 w-16 h-16 rounded-full bg-gradient-to-br ${project.gradient} opacity-30 blur-xl`} />
+
+                                        <div className="space-y-4">
+                                            <div className="inline-block px-3 py-1 rounded-full glass text-xs font-medium text-foreground/80">
+                                                {project.category}
+                                            </div>
+
+                                            <h3 className="text-2xl font-bold text-foreground group-hover:text-accent transition-colors">
+                                                {project.title}
+                                            </h3>
+
+                                            <p className="text-foreground/70 text-sm leading-relaxed">
+                                                {project.description}
+                                            </p>
+
+                                            {project.cta && (
+                                                <div className="mt-4">
+                                                    <span className="inline-flex items-center gap-2 text-accent font-medium">
+                                                        {project.cta.label} <HiArrowRight />
+                                                    </span>
+                                                </div>
+                                            )}
+                                        </div>
+                                    </div>
+
+                                    {/* Hover Border Effect */}
+                                    <div className="absolute inset-0 rounded-2xl border border-white/0 group-hover:border-white/20 transition-colors" />
+                                </motion.div>
+                            </Link>
+                        ) : (
                             <motion.div
+                                key={project.title}
                                 variants={fadeInUp}
                                 whileHover={{ y: -10 }}
                                 className="group relative overflow-hidden rounded-2xl glass-dark cursor-pointer"
@@ -112,63 +154,15 @@ export default function Portfolio() {
                                             {project.description}
                                         </p>
 
-                                        {project.cta && (
-                                            <div className="mt-4">
-                                                <span className="inline-flex items-center gap-2 text-accent font-medium">
-                                                    {project.cta.label} <HiArrowRight />
-                                                </span>
-                                            </div>
-                                        )}
+
                                     </div>
                                 </div>
 
                                 {/* Hover Border Effect */}
                                 <div className="absolute inset-0 rounded-2xl border border-white/0 group-hover:border-white/20 transition-colors" />
                             </motion.div>
-                        </Link>
-                    ) : (
-                        <motion.div
-                            key={project.title}
-                            variants={fadeInUp}
-                            whileHover={{ y: -10 }}
-                            className="group relative overflow-hidden rounded-2xl glass-dark cursor-pointer"
-                        >
-                            {/* Gradient Background */}
-                            <div className={`absolute inset-0 bg-gradient-to-br ${project.gradient} opacity-10 group-hover:opacity-20 transition-opacity`} />
-
-                            {/* Content */}
-                            <div className="relative p-8 h-80 flex flex-col justify-end">
-                                {/* Decorative Element */}
-                                <div className={`absolute top-8 right-8 w-16 h-16 rounded-full bg-gradient-to-br ${project.gradient} opacity-30 blur-xl`} />
-
-                                <div className="space-y-4">
-                                    <div className="inline-block px-3 py-1 rounded-full glass text-xs font-medium text-foreground/80">
-                                        {project.category}
-                                    </div>
-
-                                    <h3 className="text-2xl font-bold text-foreground group-hover:text-accent transition-colors">
-                                        {project.title}
-                                    </h3>
-
-                                    <p className="text-foreground/70 text-sm leading-relaxed">
-                                        {project.description}
-                                    </p>
-
-                                    {project.cta && (
-                                        <div className="mt-4">
-                                            <Link href={project.cta.href} className="inline-flex items-center gap-2 text-accent font-medium">
-                                                {project.cta.label} <HiArrowRight />
-                                            </Link>
-                                        </div>
-                                    )}
-                                </div>
-                            </div>
-
-                            {/* Hover Border Effect */}
-                            <div className="absolute inset-0 rounded-2xl border border-white/0 group-hover:border-white/20 transition-colors" />
-                        </motion.div>
-                    )
-                ))}
+                        )
+                    ))}
                 </motion.div>
 
                 {/* View All Button */}
@@ -179,7 +173,7 @@ export default function Portfolio() {
                     transition={{ delay: 0.5 }}
                     className="text-center mt-16"
                 >
-                    
+
                 </motion.div>
             </div>
         </section>
