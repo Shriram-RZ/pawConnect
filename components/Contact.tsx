@@ -141,8 +141,7 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <h3 className="font-semibold text-foreground mb-1">Email</h3>
-                                    <p className="text-foreground/70">hello@rogues.studio</p>
-                                    <p className="text-foreground/70">projects@rogues.studio</p>
+                                    <p className="text-foreground/70">admin@rogues.in</p>
                                 </div>
                             </div>
 
@@ -152,8 +151,7 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <h3 className="font-semibold text-foreground mb-1">Phone</h3>
-                                    <p className="text-foreground/70">+1 (555) 000-0000</p>
-                                    <p className="text-foreground/70">+1 (555) 111-1111</p>
+                                    <p className="text-foreground/70">+91 8754948493</p>
                                 </div>
                             </div>
 
@@ -163,8 +161,7 @@ export default function Contact() {
                                 </div>
                                 <div>
                                     <h3 className="font-semibold text-foreground mb-1">Office</h3>
-                                    <p className="text-foreground/70">456 Creative District</p>
-                                    <p className="text-foreground/70">New York, NY 10013</p>
+                                    <p className="text-foreground/70">Coimbatore , Tamil Nadu</p>
                                 </div>
                             </div>
                         </div>

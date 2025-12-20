@@ -4,8 +4,7 @@ import { motion } from "framer-motion";
 import { fadeInUp } from "@/lib/animations";
 
 const brands = [
-    "Google", "Microsoft", "Amazon", "Apple", "Meta",
-    "Netflix", "Tesla", "Adobe", "Spotify", "Airbnb"
+    "Blinking Soft", "Pi Studios", "Kandha's Catering", "Le Monochrome", "Homeideas Technology",
 ];
 
 export default function Brands() {

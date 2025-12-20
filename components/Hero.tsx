@@ -38,6 +38,7 @@ export default function Hero() {
                 animate="visible"
                 className="max-w-7xl mx-auto px-6 lg:px-8 text-center"
             >
+                <br></br>
                 {/* Badge */}
                 <motion.div variants={fadeInUp} className="inline-flex items-center gap-2 px-4 py-2 rounded-full glass mb-8">
                     <span className="w-2 h-2 bg-accent rounded-full animate-pulse" />
@@ -77,17 +78,6 @@ export default function Hero() {
                         Start Your Project
                         <HiArrowRight className="group-hover:translate-x-1 transition-transform" />
                     </motion.button>
-
-                    <motion.button
-                        whileHover={{ scale: 1.05 }}
-                        whileTap={{ scale: 0.95 }}
-                        className="group px-8 py-4 rounded-full glass border border-white/10 text-foreground font-semibold flex items-center gap-2"
-                    >
-                        <span className="w-10 h-10 rounded-full bg-gradient-to-r from-grey to-accent flex items-center justify-center">
-                            <HiPlay className="text-white" />
-                        </span>
-                        See Our Work
-                    </motion.button>
                 </motion.div>
 
                 {/* Stats */}
@@ -96,10 +86,10 @@ export default function Hero() {
                     className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-20 max-w-4xl mx-auto"
                 >
                     {[
-                        { value: "200+", label: "Projects Delivered" },
+                        { value: "50+", label: "Projects Delivered" },
                         { value: "100%", label: "Client Satisfaction" },
                         { value: "25+", label: "Creative Experts" },
-                        { value: "8+", label: "Years of Excellence" },
+                        { value: "1+", label: "Years of Excellence" },
                     ].map((stat, index) => (
                         <motion.div
                             key={stat.label}

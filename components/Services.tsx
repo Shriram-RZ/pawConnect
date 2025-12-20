@@ -87,7 +87,7 @@ function ServiceCard({ service, index }: { service: typeof services[0]; index: n
 
 export default function Services() {
     return (
-        <section id="services" className="py-32 relative">
+        <section id="services" className="pt-32 pb-16 relative">
             {/* Background Accent */}
             <div className="absolute top-0 left-1/2 -translate-x-1/2 w-96 h-96 bg-grey/5 rounded-full blur-[150px] -z-10" />
 
