@@ -1,0 +1,144 @@
+@import "tailwindcss";
+
+/* Utility Classes for Pet-Themed UI */
+.btn-primary {
+  background-color: #F4A261;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #E89350;
+  box-shadow: 0 8px 30px rgba(38, 70, 83, 0.15);
+  transform: scale(1.05);
+}
+
+.btn-primary:active {
+  transform: scale(0.95);
+}
+
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  background-color: #E76F51;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-secondary:hover {
+  background-color: #D9634A;
+  box-shadow: 0 8px 30px rgba(38, 70, 83, 0.15);
+  transform: scale(1.05);
+}
+
+.btn-outline {
+  border: 2px solid #F4A261;
+  color: #F4A261;
+  background-color: transparent;
+  padding: 0.75rem 1.5rem;
+  border-radius: 1rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.btn-outline:hover {
+  background-color: #F4A261;
+  color: white;
+  box-shadow: 0 8px 30px rgba(38, 70, 83, 0.15);
+  transform: scale(1.05);
+}
+
+.card {
+  background-color: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 3px 20px rgba(38, 70, 83, 0.08);
+  padding: 1.5rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 30px rgba(38, 70, 83, 0.15);
+}
+
+.input-field {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  border: 2px solid #E5E7EB;
+  transition: all 0.2s ease;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #F4A261;
+  box-shadow: 0 0 0 3px rgba(244, 162, 97, 0.2);
+}
+
+.label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #264653;
+  margin-bottom: 0.5rem;
+}
+
+/* Base styles */
+body {
+  color: #264653;
+  font-family: var(--font-inter), sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 600;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF4E6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #F4A261;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #E89350;
+}
+
+/* Leaflet map styles */
+.leaflet-container {
+  font-family: var(--font-inter);
+  border-radius: 1rem;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 1rem;
+  box-shadow: 0 4px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Custom paw marker */
+.custom-paw-marker {
+  background: transparent !important;
+  border: none !important;
+}
